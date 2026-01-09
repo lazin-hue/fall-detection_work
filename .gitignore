@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# ROS2 build files
+build/
+install/
+log/
+
+# Models
+*.pt
+*.pth
+*.pkl
+
+# Videos / data
+*.mp4
+new_video/
+
+# Others
+.DS_Store
